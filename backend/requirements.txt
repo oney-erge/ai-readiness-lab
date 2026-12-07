@@ -1,10 +1,10 @@
 # Runtime
-fastapi==0.165.0
-uvicorn[standard]==0.54.0
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
 pydantic==2.14.4
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
 sqlalchemy==2.1.9
-anthropic==2.14.0
+anthropic==2.17.0
 tavily-python==0.8.5
 duckduckgo-search==8.1.1
 keyring==25.7.0
@@ -14,7 +14,7 @@ fpdf2==2.9.0
 pytest==9.2.0
 pytest-asyncio==1.5.0
 httpx==0.29.0
-httpx2==2.16.2
+httpx2==2.17.1
 
 # Linting / formatting
 ruff==0.17.6
