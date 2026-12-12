@@ -31,30 +31,21 @@ Setup checks disk space, prevents concurrent dependency and frontend changes,
 retries temporary network failures up to three times, and records failures in
 `.setup/install.log`.
 
-## Desktop app (no Python needed)
+## Build the desktop app
 
-The release workflow packages AI Readiness Lab as a double-clickable desktop app, so no
-Python, Node or terminal is required. No release has been published yet; until then, run
-from source above or build the app yourself (below).
-
-1. Download the installer for your platform from the [latest release](../../releases/latest):
-   - **Windows** — `ai-readiness-lab-windows.zip` → unzip → run `AI Readiness Lab.exe`
-   - **macOS** — `ai-readiness-lab-macos.dmg` → open → drag to Applications → launch
-   - **Linux** — `ai-readiness-lab-linux.tar.gz` → extract → run `AI Readiness Lab`
-2. The app opens in its own window. Explore immediately with **sample data**, or click
-   **Enable live research** and paste an [Anthropic API key](https://console.anthropic.com/settings/keys)
-   to research real companies. The key is stored in your OS keychain and never leaves your machine
-   except to call Claude.
-
-Installers are built automatically for all three platforms by the
-[release workflow](.github/workflows/release.yml) (push a `v*` tag or run it manually).
-
-### Build the desktop app yourself
+Use the source launcher above to try the app. For a standalone desktop build,
+run the packaging script from a checkout. The
+[release workflow](.github/workflows/release.yml) shows how to package it on
+Windows, macOS, and Linux.
 
 ```bash
 ./scripts/build_desktop.sh      # builds the UI, bundles everything with PyInstaller
 # → dist/"AI Readiness Lab"/
 ```
+
+The desktop app opens with sample data. To research a real company, click
+**Enable live research** and enter an [Anthropic API key](https://console.anthropic.com/settings/keys).
+The app stores the key in your operating system's keychain and uses it to call Claude.
 
 ## Status
 
